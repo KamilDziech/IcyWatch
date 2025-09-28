@@ -1,0 +1,8 @@
+Django>=5.0
+djangorestframework
+django-filter
+psycopg[binary]
+djangorestframework-gis
+celery
+redis
+python-dotenv
